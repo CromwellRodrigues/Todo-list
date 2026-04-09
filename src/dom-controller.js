@@ -1,0 +1,1 @@
+// It listens for clicks and tells the logic modules what to do.

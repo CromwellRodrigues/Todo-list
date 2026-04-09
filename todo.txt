@@ -1,0 +1,100 @@
+[ ] Create a new folder: 12-todo-list.
+
+[ ] Initialize npm: npm init -y.
+
+[ ] Copy your package.json
+
+[ ] Copy your webpack.config.js, postcss.config.js, and tailwind.config.js.
+
+[ ] Run npm install
+
+Run npm install date-fns (this makes handling "Due Dates" much easier).
+
+Step 2
+
+[ ] The Todo Object: Should have title, description, dueDate, priority, and notes
+
+[ ] The Project Object: Essentially an array that holds multiple Todo objects.
+
+[ ] The "App State": An array of Projects (e.g., [Default Project, Work, Groceries]).
+
+
+Step 3: Create the Logic Modules src/
+
+[ ] todo.js: A factory function or class to create a new Todo object.
+
+[ ] project.js: Logic to create a project and add/remove todos from it.
+
+[ ] storage.js: (Save for later) Logic to handle localStorage.
+
+
+Step 4: Create the UI Modules
+
+[ ] dom-controller.js: This file will be the "bridge." It listens for clicks and tells the logic modules what to do.
+
+[ ] render.js: A module dedicated to drawing the list on the screen. Whenever the data changes, this function "refreshes" the view.
+
+
+Step 5: The Development Roadmap
+
+Phase 1: Basic Creation. Make a button that console-logs a new Todo object.
+
+Gemini said
+Since the Todo List project is much larger than the Restaurant page, you need a solid architecture before you write a single line of code. If you just start coding, you'll end up with "spaghetti code" that’s impossible to fix.
+
+Here is your step-by-step checklist to get started professionally:
+
+Step 1: The Environment Setup
+You don't need to reinvent the wheel. Use the same Webpack/Tailwind setup you just perfected.
+
+[ ] Create a new folder: 12-todo-list.
+
+[ ] Initialize npm: npm init -y.
+
+[ ] Copy your package.json (the one with "type": "module") from the Restaurant project.
+
+[ ] Copy your webpack.config.js, postcss.config.js, and tailwind.config.js.
+
+[ ] Run npm install to download everything.
+
+[ ] New for this project: Run npm install date-fns (this makes handling "Due Dates" much easier).
+
+Step 2: Brainstorm the "Data Structure"
+Before touching the DOM, decide what a "Todo" and a "Project" look like.
+
+[ ] The Todo Object: Should have title, description, dueDate, priority, and notes.
+a factory function is a function that returns an object. 
+
+
+[ ] The Project Object: Essentially an array that holds multiple Todo objects.
+
+[ ] The "App State": An array of Projects (e.g., [Default Project, Work, Groceries]).
+
+Step 3: Create the Logic Modules (No DOM yet!)
+Odin wants you to separate Logic from Display. Create these files in src/:
+
+[ ] todo.js: A factory function or class to create a new Todo object.
+
+[ ] project.js: Logic to create a project and add/remove todos from it.
+
+[ ] storage.js: (Save for later) Logic to handle localStorage.
+
+Step 4: Create the UI Modules
+This is where the Webpack magic happens.
+
+[ ] dom-controller.js: This file will be the "bridge." It listens for clicks and tells the logic modules what to do.
+
+[ ] render.js: A module dedicated to drawing the list on the screen. Whenever the data changes, this function "refreshes" the view.
+
+Step 5: The Development Roadmap
+Don't try to build the whole thing at once. Follow this order:
+
+Phase 1: Basic Creation. Make a button that console-logs a new Todo object. If the object looks right in the console, you're winning.
+
+Phase 2: Display. Write a function that takes your "Default Project" and renders the titles of the todos into your HTML #content div.
+
+Phase 3: Projects. Add the ability to create a "New Project" and switch between them
+
+Phase 4: Delete/Edit. Add the "Trash" icon logic to remove a todo from the array and re-render the list.
+
+Phase 5: Persistence. Finally, wrap it in localStorage so your data stays there when you refresh.
